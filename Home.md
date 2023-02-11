@@ -1,0 +1,1 @@
+# 💈 BeautySalonCRM Project Wiki
