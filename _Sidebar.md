@@ -1,0 +1,8 @@
+<h1><a href="https://github.com/raaang/BeautySalonCRM/wiki">💈 HOME</a></h1>
+
+<h2>📃 Docs</h2>
+  <u1>
+    <li><a href="https://github.com/raaang/BeautySalonCRM/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></li>
+  </ul>
+
+
