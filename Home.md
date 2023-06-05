@@ -8,15 +8,19 @@ Frontend - React, Javascript, Emotion, ContextAPI
 ## 프론트엔드 실행
 
 1. frontend 브랜치 PULL 받기
-2. 코드에디터 에서 설치
+2. frontend 폴더로 이동
+   ```
+   cd beautysalon-frontend
+   ```
+3. 코드에디터 에서 설치
    ```
    npm install
    ```
-3. 실행
+4. 실행
    ```
    npm run dev
    ```
-4. localhost:3090 에서 구동
+5. localhost:3090 에서 구동
 
 ### 프론트엔드 페이지별 url
 
