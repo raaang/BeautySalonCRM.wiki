@@ -25,5 +25,5 @@ Frontend - React, Javascript, Emotion, ContextAPI
 3. `/auth/account/signup`: 샵 회원가입
 4. `/shop`: 샵 정보
 5. `/family`: 패밀리 생성, 가입, 포인트 이동
-6. `/moreInfo`: 멤버정보
+6. `/moreInfo`: 회원 상세 정보
 7. `/reservation`: 예약
