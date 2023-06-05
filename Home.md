@@ -4,3 +4,26 @@
 
 Backend - Java, Spring, MySQL<br>
 Frontend - React, Javascript, Emotion, ContextAPI
+
+## 프론트엔드 실행
+
+1. frontend 브랜치 PULL 받기
+2. 코드에디터 에서 설치
+   ```
+   npm install
+   ```
+3. 실행
+   ```
+   npm run dev
+   ```
+4. localhost:3090 에서 구동
+
+### 프론트엔드 페이지별 url
+
+1. `/auth/account`: 샵 로그인
+2. `/auth/account/login`: 샵 로그인
+3. `/auth/account/signup`: 샵 회원가입
+4. `/shop`: 샵 정보
+5. `/family`: 패밀리 생성, 가입, 포인트 이동
+6. `/moreInfo`: 멤버정보
+7. `/reservation`: 예약
