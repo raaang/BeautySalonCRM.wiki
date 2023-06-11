@@ -35,6 +35,6 @@ Frontend - React, Javascript, Emotion, ContextAPI
 
 ## AWS 접속
 1. putty 설치
-2. session - Host Name : ec2-52-15-221-50.us-east-2.compute.amazonaws.com
+2. session - Host Name : url 주소
 3. SSH - Auth - Credentials - Private key file for authentication에 키 파일 지정 후 open
 4. login as : ubuntu
