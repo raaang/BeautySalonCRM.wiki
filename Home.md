@@ -31,3 +31,10 @@ Frontend - React, Javascript, Emotion, ContextAPI
 5. `/family`: 패밀리 생성, 가입, 포인트 이동
 6. `/moreInfo`: 회원 상세 정보
 7. `/reservation`: 예약
+
+
+## AWS 접속
+1. putty 설치
+2. session - Host Name : ec2-52-15-221-50.us-east-2.compute.amazonaws.com
+3. SSH - Auth - Credentials - Private key file for authentication에 키 파일 지정 후 open
+4. login as : ubuntu
