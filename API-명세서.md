@@ -10,12 +10,26 @@
 <summary>샵 관리</summary>
 
 
+| 기능   | method     | uri     |
+| ------- | ------- | ------- |
+| [회원가입](#회원가입) | POST | /api/shop/signup |
+| 로그인 | POST | /api/shop/signin |
+| 아이디 중복 체크 | GET | /api/shop/signup/checkid |
+| 샵 정보 조회 | GET | /api/shop/info |
+| 샵 정보 수정 | POST | /api/shop/modify |
+| 직원 등록 | POST | /api/shop/employee |
+| 직원 리스트 조회 | GET | /api/shop/employee/retrieve |
+| 직원 상세 정보 조회 | GET | /api/shop/employee/detail |
+| 직원 수정 | POST | /api/shop/employee/modify |
+| 직원 삭제   | GET | /api/shop/employee/delete   |
+
+</br>
+</br>
 
 | 기능   | method     | uri     | request header     |  request body   | response header   |  response body    | 
 | ------- | ------- | ------- | ----------- | ------------ | ------------- | ------------ |
-| ㅁ | ㅁ| ㅁ | ㅁ  | ㅁ  | ㅁ | ㅁ
-| 회원가입 | POST | /api/shop/signup | ㅁ  | ㅁ  | ㅁ | ㅁ
-| 로그인 | POST| /api/shop/signin | ㅁ  | ㅁ  | ㅁ | ㅁ
+| 회원가입 | POST | /api/shop/signup | x | ㅁ | ㅁ | ㅁ
+| 로그인 | POST| /api/shop/signin | ㅁ  | `{` <br/> `    "shopLoginId" : "salon05",` <br/> `    "shopPassword" : "aaaa1112"` <br/> `}`  | ㅁ | ㅁ
 | 아이디 중복 체크 | GET | /api/shop/signup/checkid | ㅁ  | ㅁ  | ㅁ | ㅁ
 | 샵 정보 조회 | GET | /api/shop/info | ㅁ  | ㅁ  | ㅁ | ㅁ
 | 샵 정보 수정 | POST | /api/shop/modify | ㅁ  | ㅁ  | ㅁ | ㅁ
@@ -23,12 +37,14 @@
 | 직원 리스트 조회 | GET | /api/shop/employee/retrieve | ㅁ  | ㅁ  | ㅁ | ㅁ
 | 직원 상세 정보 조회 | GET | /api/shop/employee/detail | ㅁ  | ㅁ  | ㅁ | ㅁ
 | 직원 수정 | POST | /api/shop/employee/modify | ㅁ  | ㅁ  | ㅁ | ㅁ
-| 직원 삭제   | GET | /api/shop/employee/delete   |  | `{` <br/> `    "shopLoginId" : "salon05",` <br/> `    "shopPassword" : "aaaa1112"` <br/> `}` | ㅁ   | ㅁ
+| 직원 삭제   | GET | /api/shop/employee/delete   | ㅁ | ㅁ | ㅁ   | ㅁ
 
 
-
+</br>
+</br>
 
 ## 회원가입
+
 ```
 Post - http://localhost:8080/api/shop/signup
 {
