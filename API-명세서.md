@@ -17,9 +17,9 @@
 | [아이디 중복 검사](#아이디-중복-검사) | GET | /api/shop/signup/checkid |
 | [샵 정보 조회](#샵-정보-조회) | GET | /api/shop/info |
 | [샵 정보 수정](#샵-정보-수정) | POST | /api/shop/modify |
-| 직원 등록 | POST | /api/shop/employee |
-| 직원 리스트 조회 | GET | /api/shop/employee/retrieve |
-| 직원 상세 정보 조회 | GET | /api/shop/employee/detail |
+| [직원 등록](#직원-등록) | POST | /api/shop/employee |
+| [직원 리스트 조회](#직원-리스트-조회) | GET | /api/shop/employee/retrieve |
+| [직원 상세 정보 조회](#직원-상세-정보-조회) | GET | /api/shop/employee/detail |
 | 직원 수정 | POST | /api/shop/employee/modify |
 | 직원 삭제   | GET | /api/shop/employee/delete   |
 | 메인 스타일 등록 | POST | /api/shop/style/main |
@@ -42,7 +42,20 @@ Post - http://localhost:8080/api/shop/signup
 }
 ```
 
+shopLoginId : 6-20글자. 글자(a-z), 숫자(0-9), 마침표(.)만 입력 가능 </br>
+
+shopPassword : 8~20글자 </br>
+
+shopName : 최대 50글자 </br>
+
+shopPhone : 최대 20글자 </br>
+
+shopCeo : 최대 20글자 </br>
+
+shopCeoPhone : 최대 20글자
+
 </br>
+
 
 ## 로그인
 ```
@@ -50,6 +63,19 @@ Post - http://localhost:8080/api/shop/signin
 {
     "shopLoginId" : "salon01",
     "shopPassword" : "aaaa1111"
+}
+```
+
+shopLoginId : 6-20글자. 글자(a-z), 숫자(0-9), 마침표(.)만 입력 가능 </br>
+
+shopPassword : 8~20글자 </br> </br>
+
+return
+```
+200
+{
+    "shopLoginId": "salon04",
+    "accessToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWxvbjA0IiwiYXV0aCI6IlJPTEVfVVNFUiIsImlzcyI6IkJlYXV0eSBTYWxvbiIsImlhdCI6MTY4ODU3MzMxMCwiZXhwIjoxNjg4NTczNDkwfQ.J8VSam9nACJiNtGX78HUBA29JNNWiCdPrtXLjfAJloZOxXMCWqVCTNme8rQiai1dzJsQps14egFA2LQAq5crkw"
 }
 ```
 
@@ -76,13 +102,13 @@ GET - http://localhost:8080/api/shop/info + Bearer 토큰
 return
 ```
 {
-    "shop_login_id": "salon13",
-    "shop_name": "살롱",
-    "shop_phone": "01023121323",
-    "shop_ceo": "홍길동",
-    "shop_ceo_phone": "01023131312",
-    "point_accumulation_rate": 0.0,
-    "point_accumulation_condition": ""
+    "shopLoginId": "salon04",
+    "shopName": "살롱",
+    "shopPhone": "01023121323",
+    "shopCeo": "홍길동",
+    "shopCeoPhone": "01023131312",
+    "pointAccumulationRate": 0.0,
+    "pointAccumulationCondition": ""
 }
 ```
 
@@ -93,6 +119,65 @@ return
 POST - http://localhost:8080/api/shop/modify
 ```
 
+</br>
+
+return
+```
+201
+샵 정보 수정에 성공하였습니다.
+```
+
+</br>
+
+## 직원 등록
+
+```
+Post - http://localhost:8080/api/shop/employee
+{
+    "employeeWorkStatus" : "w",
+    "employeeGender" : "f",
+    "employeeName" : "홍길동",
+    "employeePhone" : "01023121323",
+    "employeeAddress" : "서울특별시 중구",
+    "memo" : "메모"
+}
+```
+
+
+</br>
+
+## 직원 리스트 조회
+
+```
+Get - http://localhost:8080/api/shop/employee/retrieve/list?pagenum=페이지 번호&pagesize=페이지당 직원 수
+ex) http://localhost:8080/api/shop/employee/retrieve/list?pagenum=2&pagesize=3
+```
+
+</br>
+
+## 직원 상세 정보 조회
+
+```
+Get - http://localhost:8080/api/shop/employee/retrieve/detail?employeeid=직원id
+ex) http://localhost:8080/api/shop/employee/retrieve/detail?employeeid=4ca7888f-02e0-11ee-a004-0250e547dab4
+```
+
+</br>
+
+return
+```
+200
+{
+    "employeeId": "4ca7888f-02e0-11ee-a004-0250e547dab4",
+    "shopId": "c2b58557-fa46-11ed-ada1-0250e547dab4",
+    "employeeWorkStatus": "w",
+    "employeeGender": "f",
+    "employeeName": "홍길동",
+    "employeePhone": "01023121323",
+    "employeeAddress": "서울특별시 중구",
+    "memo": "메모"
+}
+```
 </details>
 
 <details>
