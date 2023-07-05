@@ -20,7 +20,7 @@
 | [직원 등록](#직원-등록) | POST | /api/shop/employee |
 | [직원 리스트 조회](#직원-리스트-조회) | GET | /api/shop/employee/retrieve |
 | [직원 상세 정보 조회](#직원-상세-정보-조회) | GET | /api/shop/employee/detail |
-| 직원 수정 | POST | /api/shop/employee/modify |
+| [직원 수정](#직원-수정) | POST | /api/shop/employee/modify |
 | [직원 삭제](#직원-삭제)   | GET | /api/shop/employee/delete   |
 | 메인 스타일 등록 | POST | /api/shop/style/main |
 | 중간 스타일 등록 | POST | /api/shop/style/middle |
