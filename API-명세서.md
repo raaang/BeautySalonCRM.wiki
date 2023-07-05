@@ -21,7 +21,7 @@
 | [직원 리스트 조회](#직원-리스트-조회) | GET | /api/shop/employee/retrieve |
 | [직원 상세 정보 조회](#직원-상세-정보-조회) | GET | /api/shop/employee/detail |
 | 직원 수정 | POST | /api/shop/employee/modify |
-| 직원 삭제   | GET | /api/shop/employee/delete   |
+| [직원 삭제](#직원-삭제)   | GET | /api/shop/employee/delete   |
 | 메인 스타일 등록 | POST | /api/shop/style/main |
 | 중간 스타일 등록 | POST | /api/shop/style/middle |
 | 하위 스타일 등록 | POST | /api/shop/style/sub |
@@ -177,6 +177,37 @@ return
     "employeeAddress": "서울특별시 중구",
     "memo": "메모"
 }
+```
+
+</br>
+
+## 직원 수정
+```
+Post - http://localhost:8080/api/shop/employee/modify
+{
+    "employeeId" : "03223c03-fd59-11ed-a004-0250e547dab4",
+    "employeeWorkStatus" : "w",
+    "employeeGender" : "f",
+    "employeeName" : "홍길동",
+    "employeePhone" : "01023121323",
+    "employeeAddress" : "서울특별시 중구",
+    "memo" : "메모"
+}
+```
+
+</br>
+
+## 직원 삭제
+```
+Get - http://localhost:8080/api/shop/employee/delete?employeeId=직원id
+ex) http://localhost:8080/api/shop/employee/delete?employeeId=4ca7888f-02e0-11ee-a004-0250e547dab4
+```
+</br>
+
+return
+```
+201
+직원 삭제에 성공하였습니다.
 ```
 </details>
 
