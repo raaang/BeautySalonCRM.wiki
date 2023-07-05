@@ -25,6 +25,7 @@
 | 메인 스타일 등록 | POST | /api/shop/style/main |
 | 중간 스타일 등록 | POST | /api/shop/style/middle |
 | 하위 스타일 등록 | POST | /api/shop/style/sub |
+| 메인 스타일 조회 | POST | /api/shop/style/retrieve/main |
 
 </br> </br> </br>
 
@@ -208,6 +209,42 @@ return
 ```
 201
 직원 삭제에 성공하였습니다.
+```
+
+</br>
+
+## 메인 스타일 등록
+
+## 중간 스타일 등록
+
+## 하위 스타일 등록
+
+## 메인 스타일 조회
+```
+Get - http://localhost:8080/api/shop/style/retrieve/main
+```
+</br>
+
+return
+```
+200
+[
+    {
+        "styleId": "25281315-17f2-11ee-bddf-0250e547dab4",
+        "styleName": "파마",
+        "styleOrder": 0
+    },
+    {
+        "styleId": "3124d85c-17f2-11ee-bddf-0250e547dab4",
+        "styleName": "염색",
+        "styleOrder": 1
+    },
+    {
+        "styleId": "ddb4f33c-17f5-11ee-bddf-0250e547dab4",
+        "styleName": "커트",
+        "styleOrder": 2
+    }
+]
 ```
 </details>
 
