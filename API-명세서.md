@@ -25,7 +25,8 @@
 | 메인 스타일 등록 | POST | /api/shop/style/main |
 | 중간 스타일 등록 | POST | /api/shop/style/middle |
 | 하위 스타일 등록 | POST | /api/shop/style/sub |
-| 메인 스타일 조회 | POST | /api/shop/style/retrieve/main |
+| [메인 스타일 조회](#메인-스타일-조회) | GET | /api/shop/style/retrieve/main |
+| [중간 스타일 조회](#중간-스타일-조회) | GET | /api/shop/style/retrieve/middle |
 
 </br> </br> </br>
 
@@ -242,6 +243,30 @@ return
     {
         "styleId": "ddb4f33c-17f5-11ee-bddf-0250e547dab4",
         "styleName": "커트",
+        "styleOrder": 2
+    }
+]
+```
+
+## 중간 스타일 조회
+```
+Get - http://localhost:8080/api/shop/style/retrieve/middle?mainStyleId=메인스타일id
+ex) http://localhost:8080/api/shop/style/retrieve/middle?mainStyleId=df42b9da-17fc-11ee-bddf-0250e547dab4
+```
+</br>
+
+return
+```
+200
+[
+    {
+        "styleId": "460e22c5-23c5-11ee-a1f6-0250e547dab4",
+        "styleName": "베이직",
+        "styleOrder": 1
+    },
+    {
+        "styleId": "4d32bb82-23c5-11ee-a1f6-0250e547dab4",
+        "styleName": "볼륨 펌",
         "styleOrder": 2
     }
 ]
