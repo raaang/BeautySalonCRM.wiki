@@ -22,9 +22,9 @@
 | [직원 상세 정보 조회](#직원-상세-정보-조회) | GET | /api/shop/employee/detail |
 | [직원 수정](#직원-수정) | POST | /api/shop/employee/modify |
 | [직원 삭제](#직원-삭제)   | GET | /api/shop/employee/delete   |
-| 메인 스타일 등록 | POST | /api/shop/style/main |
-| 중간 스타일 등록 | POST | /api/shop/style/middle |
-| 하위 스타일 등록 | POST | /api/shop/style/sub |
+| [메인 스타일 등록](#메인-스타일-등록) | POST | /api/shop/style/main |
+| [중간 스타일 등록](#중간-스타일-등록) | POST | /api/shop/style/middle |
+| [하위 스타일 등록](#하위-스타일-등록) | POST | /api/shop/style/sub |
 | [메인 스타일 조회](#메인-스타일-조회) | GET | /api/shop/style/retrieve/main |
 | [중간 스타일 조회](#중간-스타일-조회) | GET | /api/shop/style/retrieve/middle |
 
@@ -118,7 +118,7 @@ return
 
 ## 샵 정보 수정
 ```
-POST - http://localhost:8080/api/shop/modify
+POST - http://localhost:8080/api/shop/modify + Bearer 토큰
 ```
 
 </br>
@@ -134,7 +134,7 @@ return
 ## 직원 등록
 
 ```
-Post - http://localhost:8080/api/shop/employee
+Post - http://localhost:8080/api/shop/employee + Bearer 토큰
 {
     "employeeWorkStatus" : "w",
     "employeeGender" : "f",
@@ -151,7 +151,7 @@ Post - http://localhost:8080/api/shop/employee
 ## 직원 리스트 조회
 
 ```
-Get - http://localhost:8080/api/shop/employee/retrieve/list?pagenum=페이지 번호&pagesize=페이지당 직원 수
+Get - http://localhost:8080/api/shop/employee/retrieve/list?pagenum=페이지 번호&pagesize=페이지당 직원 수 + Bearer 토큰
 ex) http://localhost:8080/api/shop/employee/retrieve/list?pagenum=2&pagesize=3
 ```
 
@@ -160,7 +160,7 @@ ex) http://localhost:8080/api/shop/employee/retrieve/list?pagenum=2&pagesize=3
 ## 직원 상세 정보 조회
 
 ```
-Get - http://localhost:8080/api/shop/employee/retrieve/detail?employeeid=직원id
+Get - http://localhost:8080/api/shop/employee/retrieve/detail?employeeid=직원id + Bearer 토큰
 ex) http://localhost:8080/api/shop/employee/retrieve/detail?employeeid=4ca7888f-02e0-11ee-a004-0250e547dab4
 ```
 
@@ -185,7 +185,7 @@ return
 
 ## 직원 수정
 ```
-Post - http://localhost:8080/api/shop/employee/modify
+Post - http://localhost:8080/api/shop/employee/modify + Bearer 토큰
 {
     "employeeId" : "03223c03-fd59-11ed-a004-0250e547dab4",
     "employeeWorkStatus" : "w",
@@ -201,7 +201,7 @@ Post - http://localhost:8080/api/shop/employee/modify
 
 ## 직원 삭제
 ```
-Get - http://localhost:8080/api/shop/employee/delete?employeeId=직원id
+Get - http://localhost:8080/api/shop/employee/delete?employeeId=직원id + Bearer 토큰
 ex) http://localhost:8080/api/shop/employee/delete?employeeId=4ca7888f-02e0-11ee-a004-0250e547dab4
 ```
 </br>
@@ -215,14 +215,34 @@ return
 </br>
 
 ## 메인 스타일 등록
+```
+Post - http://localhost:8080/api/shop/style/main + Bearer 토큰
+{
+    "styleName" : "염색"
+}
+```
 
 ## 중간 스타일 등록
+```
+Post - http://localhost:8080/api/shop/style/middle + Bearer 토큰
+{
+    "styleName" : "중간 염색",
+    "mainStyleId" : "df42b9da-17fc-11ee-bddf-0250e547dab4"
+}
+```
 
 ## 하위 스타일 등록
+```
+Post - http://localhost:8080/api/shop/style/sub + Bearer 토큰
+{
+    "styleName" : "하위 염색",
+    "middleStyleId" : "01047f6c-1834-11ee-bddf-0250e547dab4"
+}
+```
 
 ## 메인 스타일 조회
 ```
-Get - http://localhost:8080/api/shop/style/retrieve/main
+Get - http://localhost:8080/api/shop/style/retrieve/main + Bearer 토큰
 ```
 </br>
 
@@ -250,7 +270,7 @@ return
 
 ## 중간 스타일 조회
 ```
-Get - http://localhost:8080/api/shop/style/retrieve/middle?mainStyleId=메인스타일id
+Get - http://localhost:8080/api/shop/style/retrieve/middle?mainStyleId=메인스타일id + Bearer 토큰
 ex) http://localhost:8080/api/shop/style/retrieve/middle?mainStyleId=df42b9da-17fc-11ee-bddf-0250e547dab4
 ```
 </br>
