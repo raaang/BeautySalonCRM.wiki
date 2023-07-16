@@ -27,6 +27,7 @@
 | [하위 스타일 등록](#하위-스타일-등록) | POST | /api/shop/style/sub |
 | [메인 스타일 조회](#메인-스타일-조회) | GET | /api/shop/style/retrieve/main |
 | [중간 스타일 조회](#중간-스타일-조회) | GET | /api/shop/style/retrieve/middle |
+| [하위 스타일 조회](#하위-스타일-조회) | GET | /api/shop/style/retrieve/sub |
 
 </br> </br> </br>
 
@@ -288,6 +289,25 @@ return
         "styleId": "4d32bb82-23c5-11ee-a1f6-0250e547dab4",
         "styleName": "볼륨 펌",
         "styleOrder": 2
+    }
+]
+```
+
+## 하위 스타일 조회
+```
+Get - http://localhost:8080/api/shop/style/retrieve/sub?middleStyleId=중간 스타일id + Bearer 토큰
+ex) http://localhost:8080/api/shop/style/retrieve/sub?middleStyleId=01047f6c-1834-11ee-bddf-0250e547dab4
+```
+</br>
+
+return
+```
+200
+[
+    {
+        "styleId": "f40daab3-23c6-11ee-a1f6-0250e547dab4",
+        "styleName": "파마",
+        "styleOrder": 1
     }
 ]
 ```
