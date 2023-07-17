@@ -158,6 +158,31 @@ ex) http://localhost:8080/api/shop/employee/retrieve/list?pagenum=2&pagesize=3
 
 </br>
 
+return
+```
+200
+{
+    "employeeList": [
+        {
+            "employeeId": "d8067294-02df-11ee-a004-0250e547dab4",
+            "employeeName": "김길동",
+            "employeePhone": "01023121323",
+            "employeeWorkStatus": "w"
+        },
+        {
+            "employeeId": "4ca7888f-02e0-11ee-a004-0250e547dab4",
+            "employeeName": "홍길동",
+            "employeePhone": "01023121323",
+            "employeeWorkStatus": "w"
+        }
+    ],
+    "totalPageNum": 1,
+    "pageSize": 7
+}
+```
+
+</br>
+
 ## 직원 상세 정보 조회
 
 ```
