@@ -28,6 +28,7 @@
 | [메인 스타일 조회](#메인-스타일-조회) | GET | /api/shop/style/retrieve/main |
 | [중간 스타일 조회](#중간-스타일-조회) | GET | /api/shop/style/retrieve/middle |
 | [하위 스타일 조회](#하위-스타일-조회) | GET | /api/shop/style/retrieve/sub |
+| [예약 등록](#예약-등록) | POST | /api/reservation/register |
 
 </br> </br> </br>
 
@@ -335,6 +336,23 @@ return
         "styleOrder": 1
     }
 ]
+```
+
+## 예약 등록
+```
+Post - http://localhost:8080/api/reservation/register + Bearer 토큰
+{
+    "customerId" : "d188e1f0-1833-11ee-bddf-0250e547dab4",
+    "employeeId" : "d188e1f0-1833-11ee-bddf-0250e547dab4",
+    "dateTime" : "2023-07-20",
+    "reservationStart" : "2022-07-20T11:00:00",
+    "reservationEnd" : "2022-07-20T13:00:00",
+    "mainStyleId" : "d188e1f0-1833-11ee-bddf-0250e547dab4",
+    "middleStyleId" : "d188e1f0-1833-11ee-bddf-0250e547dab4",
+    "subStyleId" : "d188e1f0-1833-11ee-bddf-0250e547dab4",
+    "price" : 100000,
+    "request" : "연보라색으로 염색하고 싶어요"
+}
 ```
 </details>
 
